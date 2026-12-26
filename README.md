@@ -19,3 +19,9 @@ Open http://127.0.0.1:5000 in your browser. Stop with Ctrl+C.
 
 ## Portfolio
 Explain the routes, data flow and limitations. Customize and test before publishing. This is a local learning project, not production software.
+## Future Enhancements
+
+- Improve resume analysis accuracy.
+- Add personalized skill recommendations.
+- Support multiple resume formats.
+- Improve the user interface.
