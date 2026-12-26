@@ -25,3 +25,7 @@ Explain the routes, data flow and limitations. Customize and test before publish
 - Add personalized skill recommendations.
 - Support multiple resume formats.
 - Improve the user interface.
+
+## Project Objective
+
+The objective of this project is to help job seekers evaluate their resumes and identify areas for improvement.
